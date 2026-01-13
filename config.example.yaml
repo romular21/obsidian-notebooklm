@@ -1,0 +1,53 @@
+# Obsidian → NotebookLM Adapter Configuration
+# Copy this file to config.yaml and customize
+
+# Path to your Obsidian vault
+# Windows: C:\Users\YourName\Documents\MyVault
+# macOS/Linux: ~/Documents/MyVault
+vault_path: ~/Documents/MyVault
+
+# Google OAuth credentials file path
+credentials_path: credentials.json
+
+# Debounce delay (seconds) - prevents multiple syncs on rapid changes
+debounce_seconds: 2.0
+
+
+# ============================================
+# OPTION 1: Single target (simple setup)
+# ============================================
+
+# Folders to sync (relative to vault root)
+folders:
+  - Projects
+  - Notes
+  - Reference
+
+# Google Doc ID - get from URL: https://docs.google.com/document/d/[THIS_PART]/edit
+doc_id: YOUR_GOOGLE_DOC_ID_HERE
+
+
+# ============================================
+# OPTION 2: Multiple targets (comment out Option 1 above, uncomment below)
+# ============================================
+
+# targets:
+#   - name: Work
+#     doc_id: FIRST_DOC_ID
+#     folders:
+#       - Projects
+#       - Meetings
+#       - Clients
+#
+#   - name: Personal
+#     doc_id: SECOND_DOC_ID
+#     folders:
+#       - Journal
+#       - Ideas
+#       - Learning
+#
+#   - name: Reference
+#     doc_id: THIRD_DOC_ID
+#     folders:
+#       - Reference
+#       - Archive
